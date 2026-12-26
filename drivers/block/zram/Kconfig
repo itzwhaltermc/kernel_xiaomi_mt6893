@@ -58,7 +58,7 @@ config ZRAM_MULTI_COMP
 config ZRAM_DEFAULT_RECOMP_ALGORITHM
 	string "Default secondary ZRAM compression algorithm"
 	depends on ZRAM && ZRAM_MULTI_COMP
-	default "zstd"
+	default "lz4"
 	help
 	  Compression algorithm used for automatic recompression.  This is
 	  the secondary algorithm; the primary algorithm configured with
