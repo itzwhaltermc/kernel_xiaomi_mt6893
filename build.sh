@@ -27,7 +27,7 @@ function zupload()
     fi
     cp out/arch/arm64/boot/Image.gz AnyKernel/
     cd AnyKernel
-    zip -r9 4.19.325-MK-$DEVICE.zip * -x .git .github README.md "*.zip"
+    zip -r9 MK-$DEVICE-KSU.zip * -x .git .github README.md "*.zip"
     cd ..
 }
 
